@@ -1,6 +1,6 @@
 # List vs Set vs Map
 
-![alt text](image.png)
+![alt text](DB/ListVsSetVsMap1.png)
 
 List :
 implementations - ArrayList,LinkedList,Vector
