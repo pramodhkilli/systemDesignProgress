@@ -9,7 +9,7 @@ delete - not allowed, size is fixed
 update - numbers[i] = updatedElement
 print all elements - loop and print
 
-ArrayList : ArrayList<Integer> numbersList = new ArrayList<>();
+```ArrayList : ArrayList<Integer> numbersList = new ArrayList<>();```
 
 size - numbersList.size()
 fetching - numbersList.get(2)
