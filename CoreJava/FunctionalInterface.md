@@ -33,3 +33,24 @@ Square s1 = number -> {
 as there is only single line, we can remove the curly braces as well, but if the single line is a return statement, we have to remove the return keyword as well
 
 Square s1 = number -> number*number
+
+some important functional interafaces
+
+1. Predicate : it has the method test, which accept an argument same as the data type during creation of the predicate
+
+    ```Predicate<Integer> p = (num) -> num%2==0```
+    ```p.test(1)```
+
+2. Function : this accepts two data types, one to accept and one to return, basically transforms one data into other
+
+    ```Function<String,Integer> f = (str) -> str.length();```
+    ```f.apply("pramodh")```
+
+3. Consumer : accepts some data, but returns nothing
+    ```Consumer<String> c = (str) -> System.out.println(str);```
+    ```c.accept("pramodh");```
+
+4. Supplier : does not take any input, but returns some value
+
+    ```Supplier<Integer> s = () -> Math.Random();```
+    ```s.get()```
